@@ -1,0 +1,60 @@
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #0542b4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main{
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+article{
+    display: flex;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+img{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+h2{
+    color: #0542b4;
+}
+
+button{
+    background-color: #0542b4;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #032d7a;
+    transform: scale(1.05);
+}
+
+.artigo-autor{
+    color: gray;
+    font-style: italic;
+}

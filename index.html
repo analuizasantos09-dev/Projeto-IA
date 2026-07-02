@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+
+</head>
+
+<body>
+    <header>
+        <h1>As manchetes do momento</h1>
+        <p>Fique por dentro das manchetes do momento!</p>
+        <style>
+            header {
+                background-color: #0542b4;
+                color: #ffffff;
+                text-align: center;
+                max-width: 800px;
+                margin:  auto;
+                padding: 16px;
+                
+                              }
+
+            main {
+                background-color: #FFFFFF;
+                color: #182963;
+
+            }
+
+            article {
+                display: flex;
+            }
+
+            img {
+                width: 500px;
+                height: 500px;
+            }
+
+            .artigo-autor {
+                font-weight: bold;
+            }
+         
+        </style>
+    </header>
+
+    <main>
+        <article>
+            <img src="https://lncimg.lance.com.br/cdn-cgi/image/width=950,quality=75,fit=pad,format=webp/uploads/2026/06/selecao-brasileira-posada-japao-copa-do-mundo-2906-scaled-aspect-ratio-512-320.jpg"
+                alt="Logotipo conceitual de tecnologia e educacao: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco.">
+
+            <div>
+                <h2>Brasil conquista o hexa em final emocionante da Copa do Mundo de 2026</h2>
+                <p class="artigo-autor">Por: Zion Suzuki</p>
+                <p>Em uma partida histórica, o Brasil venceu a França por 3 a 2 e conquistou o tão sonhado hexacampeonato mundial. A final foi decidida na prorrogação, após um empate de 2 a 2 no tempo regulamentar.
+
+O gol do título saiu aos 117 minutos, levando a torcida brasileira à loucura. Milhares de torcedores comemoraram nas ruas de todo o país, com festas que atravessaram a madrugada.
+
+A campanha da Seleção foi marcada por grandes atuações, superando adversários fortes ao longo do mata-mata. O técnico foi elogiado pelas escolhas táticas e pela união do grupo.
+</p>
+                <button>❤️<span>0</span></button>
+                <button>👍<span>0</span></button>
+            </div>
+        </article>
+        <article>
+            <img src="halland + vini jr.jpeg"
+                alt="">
+
+            <div>
+                <h2>Choquei : Erling Haaland anuncia gravidez de Vinicius Junior</h2>
+                <p class="artigo-autor">Por: Virginia Fonseca</p>
+                <p>Haaland surpreende fãs ao anunciar que está grávido de Vini Jr.
+
+Na manhã desta quarta-feira, uma publicação satírica tomou conta das redes sociais ao afirmar que o atacante Erling Haaland estaria grávido do brasileiro Vini Jr. A notícia rapidamente viralizou, fazendo milhares de pessoas comentarem e compartilharem a história.
+
+Segundo a publicação , os dois jogadores teriam feito um anúncio durante um evento esportivo, deixando os torcedores completamente surpresos.</p>
+                <button>❤️<span>0</span></button>
+                <button>👍<span>0</span></button>
+            </div>
+        </article>
+
+    </main>
+</body>
+
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao) {
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            texto.textContent++;
+        }
+    });
+
+
+
+</script>
+
+</html>
