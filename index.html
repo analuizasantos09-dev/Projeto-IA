@@ -104,7 +104,9 @@ Segundo a publicação , os dois jogadores teriam feito um anúncio durante um e
         function botaoClicado() {
             console.log("fui clicado");
             let texto = botao.querySelector("span");
-            texto.textContent++;
+            if (texto.textContent == "0") {
+    texto.textContent++;
+}
         }
     });
 
